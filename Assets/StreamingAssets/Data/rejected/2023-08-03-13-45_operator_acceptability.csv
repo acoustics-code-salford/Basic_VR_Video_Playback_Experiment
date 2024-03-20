@@ -1,0 +1,25 @@
+participant,video,sound,sounder,score
+2023-08-03-13-45,30 Second 1_compressed_6k,2_0.5_0.2,tp,2.287061
+2023-08-03-13-45,30 Second 2_compressed_6k,2_0.5_0.2,ideal,2.66571
+2023-08-03-13-45,30 Second 1_compressed_6k,Track 1 - Loud v2,tp,4.252801
+2023-08-03-13-45,30 Second 1_compressed_6k,4_0.5_0.2,tp,1.068264
+2023-08-03-13-45,30 Second 3_compressed_6k,C1_I_1,ideal,0.7385099
+2023-08-03-13-45,30 Second 3_compressed_6k,Track 1 - Loud v2,tp,3.244739
+2023-08-03-13-45,30 Second 2_compressed_6k,C1_I_1,ideal,0.8445224
+2023-08-03-13-45,30 Second 3_compressed_6k,2_0.5_0.2,ideal,1.371774
+2023-08-03-13-45,30 Second 2_compressed_6k,Track 1 - Loud v2,tp,4.012942
+2023-08-03-13-45,30 Second 2_compressed_6k,4_0.5_0.2,tp,1.196708
+2023-08-03-13-45,30 Second 1_compressed_6k,Track 1 - Loud v2,ideal,4.655815
+2023-08-03-13-45,30 Second 1_compressed_6k,4_0.5_0.2,ideal,1.154516
+2023-08-03-13-45,30 Second 2_compressed_6k,4_0.5_0.2,ideal,1.049477
+2023-08-03-13-45,30 Second 3_compressed_6k,Track 1 - Loud v2,ideal,4.585114
+2023-08-03-13-45,30 Second 1_compressed_6k,C1_I_1,tp,0.7351521
+2023-08-03-13-45,30 Second 2_compressed_6k,2_0.5_0.2,tp,0.6449304
+2023-08-03-13-45,30 Second 3_compressed_6k,4_0.5_0.2,tp,1.253803
+2023-08-03-13-45,30 Second 3_compressed_6k,2_0.5_0.2,tp,0.8771378
+2023-08-03-13-45,30 Second 1_compressed_6k,C1_I_1,ideal,0.7118833
+2023-08-03-13-45,30 Second 1_compressed_6k,2_0.5_0.2,ideal,1.20403
+2023-08-03-13-45,30 Second 2_compressed_6k,Track 1 - Loud v2,ideal,4.40625
+2023-08-03-13-45,30 Second 3_compressed_6k,C1_I_1,tp,0.8058145
+2023-08-03-13-45,30 Second 3_compressed_6k,4_0.5_0.2,ideal,1.014163
+2023-08-03-13-45,30 Second 2_compressed_6k,C1_I_1,tp,0.6438603

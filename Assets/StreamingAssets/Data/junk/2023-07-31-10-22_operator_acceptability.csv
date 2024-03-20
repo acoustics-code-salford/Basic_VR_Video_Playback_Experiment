@@ -1,0 +1,10 @@
+participant,video,sounder,score
+2023-07-31-10-22,30 Second 3_compressed_6k,4_0.5_0.2,tp,4.350067
+2023-07-31-10-22,30 Second 1_compressed_6k,4_0.5_0.2,ideal,2.712313
+2023-07-31-10-22,30 Second 3_compressed_6k,4_0.5_0.2,ideal,2.094429
+2023-07-31-10-22,30 Second 3_compressed_6k,C1_I_1,ideal,4.349027
+2023-07-31-10-22,30 Second 2_compressed_6k,Track 1 - Loud v2,tp,2.690199
+2023-07-31-10-22,30 Second 1_compressed_6k,2_2.5_0.2,ideal,0.8917329
+2023-07-31-10-22,30 Second 1_compressed_6k,2_0.5_0.2,tp,2.069025
+2023-07-31-10-22,30 Second 1_compressed_6k,4_0.5_0.2,tp,2.049937
+2023-07-31-10-22,30 Second 1_compressed_6k,C1_I_1,tp,4.318173
